@@ -10,7 +10,20 @@ The apllication offers:
 
 # Screenshots
 
-<img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908226701.png" width=50% height=50%>
+
+<table style="width:100%">
+  <tr>
+    <td><img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908226701.png"></td>
+    <td><img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908269134.png"></td>
+    <td><img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908226701.png"></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908313497.png"></td>
+    <td><img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908437008.png"></td>
+    <td><img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908622632.png"></td>
+  </tr>
+</table>
 
 
 
