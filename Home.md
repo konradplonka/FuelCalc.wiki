@@ -15,7 +15,7 @@ The apllication offers:
   <tr>
     <td><img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908226701.png"></td>
     <td><img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908269134.png"></td>
-    <td><img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908226701.png"></td>
+    <td><img src="https://github.com/konradplonka/FuelCalc/blob/master/img/screener_1587908289527.png"></td>
   </tr>
 
   <tr>
